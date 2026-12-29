@@ -143,8 +143,8 @@ your own exported media.
 Crate Digger is available through Maven Central, so to use it in your
 Maven project, all you need is to include the appropriate dependency.
 
-+++<a href="https://maven-badges.herokuapp.com/maven-central/org.deepsymmetry/crate-digger"><img
- src="https://maven-badges.herokuapp.com/maven-central/org.deepsymmetry/crate-digger/badge.svg"
++++<a href="https://central.sonatype.com/artifact/org.deepsymmetry/crate-digger"><img
+ src="https://img.shields.io/maven-central/v/org.deepsymmetry/crate-digger"
   alt="Maven Central"></a>+++
 
 Click the **maven central** badge above to view the repository entry
